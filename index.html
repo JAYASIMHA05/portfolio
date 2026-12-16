@@ -1,0 +1,646 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>Jayasimha Rao M — Cloud &amp; AI Engineer</title>
+    <meta name="description" content="Portfolio of Jayasimha Rao M, a final-year MCA student and Cloud / AI Engineer building fault-tolerant cloud backends and measured RAG retrieval pipelines." />
+    <meta name="author" content="Jayasimha Rao M" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#0b0d10" />
+    <!-- TODO: Replace canonical and og:url with your deployed production URL -->
+    <link rel="canonical" href="https://example.vercel.app/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://example.vercel.app/" />
+    <meta property="og:title" content="Jayasimha Rao M — Cloud &amp; AI Engineer" />
+    <meta property="og:description" content="Case studies in fault-tolerant cloud backends and measured AI retrieval pipelines." />
+    <!-- TODO: Replace /og-image.svg with a 1200x630 PNG/JPG for full social platform support -->
+    <meta property="og:image" content="/og-image.svg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jayasimha Rao M — Cloud and AI Engineer Portfolio" />
+
+    <!-- Twitter / X Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Jayasimha Rao M — Cloud &amp; AI Engineer" />
+    <meta name="twitter:description" content="Case studies in fault-tolerant cloud backends and measured AI retrieval pipelines." />
+    <meta name="twitter:image" content="/og-image.svg" />
+
+    <!-- Typography: Sans-Serif Body + Mono Accent -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Header (shares exact .container width and padding with all sections) -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Jayasimha Rao M — Home">
+                <span class="brand-mark" aria-hidden="true">JR</span>
+                <span class="brand-name">Jayasimha Rao M</span>
+            </a>
+
+            <div class="header-controls">
+                <nav class="primary-nav" aria-label="Primary navigation">
+                    <ul class="nav-list">
+                        <li><a class="nav-link" href="#work">Projects</a></li>
+                        <li><a class="nav-link" href="#skills">Skills</a></li>
+                        <li>
+                            <a class="nav-link" href="#experience">
+                                Experience
+                            </a>
+                        </li>
+                        <li><a class="nav-link" href="#about">About</a></li>
+                        <li><a class="nav-link" href="#education">Education</a></li>
+                        <li><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <a class="nav-resume-btn" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+          Resume
+          <span class="sr-only">(opens PDF in a new tab)</span>
+        </a>
+
+                <button type="button" class="icon-btn theme-toggle" id="theme-toggle" aria-pressed="true" aria-label="Switch to light mode" title="Toggle color theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+                <button type="button" class="icon-btn menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open navigation menu">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobile-drawer" hidden>
+            <div class="container">
+                <nav aria-label="Mobile navigation">
+                    <ul class="mobile-nav-list">
+                        <li><a class="mobile-nav-link" href="#work">Selected Work</a></li>
+                        <li><a class="mobile-nav-link" href="#skills">Skills</a></li>
+                        <li>
+                            <a class="mobile-nav-link" href="#experience">
+                                Experience
+                            </a>
+                        </li>
+                        <li><a class="mobile-nav-link" href="#about">About</a></li>
+                        <li><a class="mobile-nav-link" href="#education">Education</a></li>
+                        <li><a class="mobile-nav-link" href="#contact">Contact</a></li>
+                        <li>
+                            <a class="mobile-nav-link mobile-resume-link" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                Resume (PDF)
+              </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- 1. Hero Section -->
+        <section class="hero section" id="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <p class="eyebrow">
+                        <span class="accent-dot" aria-hidden="true"></span>
+                        <span>Open to Internships &amp; Opportunities</span>
+                    </p>
+
+                    <p class="hero-greeting">Hello, I'm</p>
+
+                    <h1 class="hero-title" id="hero-title">
+                        Jayasimha Rao M
+                    </h1>
+
+                    <h2 class="hero-role">
+                        Aspiring Cloud &amp; AI Engineer
+                    </h2>
+
+                    <p class="hero-sub">
+                        MCA student at Chanakya University with interests in Cloud Computing, Backend Development, Artificial Intelligence and Data Analytics. Passionate about building practical software solutions that solve real-world problems.
+                    </p>
+
+                    <!-- TODO: Add mono proof line under subtitle once real project name and measured result are provided:
+          <p class="hero-proof">Currently building: project name &middot; measured result</p>
+          -->
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="#work">View Projects</a>
+                        <a class="btn btn-secondary" href="#contact">Contact</a>
+                    </div>
+
+                    <ul class="hero-links" aria-label="External profiles and resume">
+                        <li>
+                            <a class="hero-text-link" href="https://github.com/JAYASIMHA05" target="_blank" rel="noopener noreferrer">
+                GitHub <span class="sr-only">(opens in a new tab)</span>
+              </a>
+                        </li>
+                        <li>
+                            <a class="hero-text-link" href="https://www.linkedin.com/in/jayasimha07" target="_blank" rel="noopener noreferrer">
+                LinkedIn <span class="sr-only">(opens in a new tab)</span>
+              </a>
+                        </li>
+                        <li>
+                            <a class="hero-text-link" href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+                Resume <span class="sr-only">(opens PDF in a new tab)</span>
+              </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Selected Work (AyushLink AI Case Study) -->
+        <section class="section" id="work" aria-labelledby="work-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <p class="section-label">01 / Selected Work</p>
+                    <h2 class="section-title" id="work-title">Featured system documented by design decisions.</h2>
+                </header>
+
+                <div class="case-studies">
+                    <!-- Case Study: AyushLink AI -->
+                    <!-- TODO: Confirm target clinic/user research context, queue wait calculation, double-booking lock, live update transport, stack, and GitHub URL -->
+                    <article class="case-card reveal" aria-labelledby="case-1-title">
+                        <div class="case-top">
+                            <div>
+                                <p class="case-index">CASE STUDY &middot; FULL-STACK HEALTHCARE SYSTEM</p>
+                                <h3 class="case-title" id="case-1-title">AyushLink AI: Clinic Appointment &amp; Live Queue System</h3>
+                            </div>
+                        </div>
+
+                        <div class="case-grid">
+                            <div class="case-block">
+                                <h4 class="case-heading">Problem</h4>
+                                <!-- TODO: Confirm who this was built for and what workflow was observed or researched -->
+                                <p>
+                                    Booking a clinic visit usually means turning up without knowing how long the wait will be, while doctors and reception track the day&rsquo;s queue by hand.
+                                </p>
+                            </div>
+
+                            <div class="case-block">
+                                <h4 class="case-heading">Decisions</h4>
+                                <ul class="decision-list">
+                                    <li>
+                                        <strong>Four roles with separate permissions (patient, doctor, reception, admin):</strong> each person sees and changes only what their job needs.
+                                    </li>
+                                    <li>
+                                        <strong>Doctor onboarding gated by admin approval:</strong> doctors submit clinic details, license, and certificate, and can manage appointments only after verification.
+                                    </li>
+                                    <li>
+                                        <strong>PIN-aware registration:</strong> India Post PIN lookup suggests district, city, and state, cutting data-entry errors and powering search by city, specialization, or PIN.
+                                    </li>
+                                    <!-- TODO: Add decisions for:
+                    1. Queue model (how patient position & wait are calculated and how "advance queue" updates patient views)
+                    2. Booking integrity (how slot double-booking is prevented)
+                    3. Live updates (polling vs WebSockets, and why)
+                  -->
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="architecture-box" aria-label="Architecture diagram for AyushLink AI">
+                            <div class="arch-header">
+                                <span class="arch-label">Architecture</span>
+                                <span class="arch-meta">Roles, request &amp; queue update path</span>
+                            </div>
+                            <svg class="arch-svg" viewBox="0 0 460 220" role="img" aria-label="Architecture diagram: Four roles (Patient, Doctor, Reception, Admin) interact with the Frontend, which calls the API and Database; Doctor queue advances flow through the API and Database to update patient queue views">
+                <defs>
+                  <marker id="arch-arrow-1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                    <path d="M 0 1 L 10 5 L 0 9 z" class="svg-arrow-head" />
+                  </marker>
+                </defs>
+
+                <!-- Row 1: Primary Path -->
+                <rect x="8" y="20" width="112" height="52" rx="6" class="svg-node" />
+                <text x="64" y="42" text-anchor="middle" class="svg-text">4 Roles</text>
+                <text x="64" y="58" text-anchor="middle" class="svg-sub">Patient · Doctor · Staff</text>
+
+                <line x1="120" y1="46" x2="142" y2="46" class="svg-edge" marker-end="url(#arch-arrow-1)" />
+
+                <rect x="146" y="20" width="96" height="52" rx="6" class="svg-node" />
+                <text x="194" y="49" text-anchor="middle" class="svg-text">Frontend</text>
+
+                <line x1="242" y1="46" x2="264" y2="46" class="svg-edge" marker-end="url(#arch-arrow-1)" />
+
+                <rect x="268" y="20" width="84" height="52" rx="6" class="svg-node svg-node-accent" />
+                <text x="310" y="49" text-anchor="middle" class="svg-text">API</text>
+
+                <line x1="352" y1="46" x2="372" y2="46" class="svg-edge" marker-end="url(#arch-arrow-1)" />
+
+                <rect x="376" y="20" width="76" height="52" rx="6" class="svg-node" />
+                <text x="414" y="49" text-anchor="middle" class="svg-text">Database</text>
+
+                <!-- Row 2: Queue Update Path -->
+                <rect x="268" y="116" width="184" height="48" rx="6" class="svg-node svg-node-accent" />
+                <text x="360" y="137" text-anchor="middle" class="svg-text">Doctor: Advance Queue</text>
+                <text x="360" y="153" text-anchor="middle" class="svg-sub">Persists state via API</text>
+
+                <line x1="310" y1="116" x2="310" y2="76" class="svg-edge" marker-end="url(#arch-arrow-1)" />
+
+                <path d="M 268 140 L 218 140" fill="none" class="svg-edge svg-edge-dashed" marker-end="url(#arch-arrow-1)" />
+
+                <rect x="8" y="116" width="206" height="48" rx="6" class="svg-node" />
+                <text x="111" y="137" text-anchor="middle" class="svg-text">Patient Queue View</text>
+                <text x="111" y="153" text-anchor="middle" class="svg-sub">Updated position &amp; wait status</text>
+
+                <text x="230" y="196" text-anchor="middle" class="svg-caption">Solid: role &amp; API data path · Dashed: live queue state update to patients</text>
+              </svg>
+                        </div>
+
+                        <div class="case-footer-grid">
+                            <div class="case-block">
+                                <h4 class="case-heading">Result</h4>
+                                <p>
+                                    Working demo with sample data; evaluation in progress.
+                                </p>
+                                <!-- TODO: Replace with measured facts once recorded (e.g. tests written, load tested to N concurrent bookings, queue update latency) -->
+                                <p class="measured-line">
+                                    <span class="measured-label">Measured:</span> Evaluation in progress
+                                </p>
+                            </div>
+
+                            <div class="case-block">
+                                <h4 class="case-heading">Stack</h4>
+                                <!-- TODO: Add exact frontend, backend, database, and auth stack tags once confirmed -->
+                                <ul class="stack-tags" aria-label="AyushLink AI tech stack">
+                                    <li>Role-Based Access</li>
+                                    <li>India Post PIN API</li>
+                                    <li>Vercel</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="case-links">
+                            <a class="btn btn-primary btn-sm" href="https://ayush-link-ai.vercel.app/" target="_blank" rel="noopener noreferrer">
+                Live Demo
+                <span class="sr-only">for AyushLink AI (opens in a new tab)</span>
+              </a>
+                            <a class="btn btn-secondary btn-sm" href="https://github.com/JAYASIMHA05/AyushLink_AI" target="_blank" rel="noopener noreferrer">
+                GitHub
+                <span class="sr-only">for AyushLink AI (opens in a new tab)</span>
+              </a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Skills Section -->
+        <section class="section section-border" id="skills" aria-labelledby="skills-title">
+            <div class="container">
+                <header class="section-header reveal">
+                    <p class="section-label">02 / Technical Skills</p>
+                    <h2 class="section-title" id="skills-title">Technical Skills &amp; Technologies</h2>
+                </header>
+
+                <!-- TODO: Confirm exact skills list you want to defend and highlight those used in AyushLink AI once stack is provided -->
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <h3 class="skill-category">Cloud &amp; DevOps</h3>
+                        <ul class="skill-list">
+                            <li>AWS (EC2, S3, RDS, IAM)</li>
+                            <li>Docker &amp; Compose</li>
+                            <li>Linux (systemd, UFW, SSH)</li>
+                            <li>Nginx Reverse Proxy</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3 class="skill-category">Artificial Intelligence</h3>
+                        <ul class="skill-list">
+                            <li>pgvector</li>
+                            <li>BM25 &amp; Reciprocal Rank Fusion</li>
+                            <li>Sentence Embeddings</li>
+                            <li>LLM APIs (Structured JSON)</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3 class="skill-category">Backend &amp; Databases</h3>
+                        <ul class="skill-list">
+                            <li>Python (FastAPI)</li>
+                            <li>Java (Spring Boot)</li>
+                            <li>PostgreSQL (SQL, Indexing)</li>
+                            <li>Redis</li>
+                        </ul>
+                    </article>
+
+                    <article class="skill-card reveal">
+                        <h3 class="skill-category">Development Tools</h3>
+                        <ul class="skill-list">
+                            <li>Git &amp; GitHub Actions</li>
+                            <li>Pytest &amp; JUnit</li>
+                            <li>TypeScript, HTML &amp; CSS</li>
+                            <li>Bash &amp; cURL</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+
+            <div class="container">
+
+                <header class="section-header">
+                    <p class="section-label">03 / Experience</p>
+                    <h2 class="section-title" id="experience-title">
+                        Internship Experience
+                    </h2>
+                </header>
+
+                <article class="experience-card">
+
+                    <div class="experience-header">
+                        <div>
+                            <h3>Product Development – Data Analyst Intern</h3>
+
+                            <p class="experience-company">
+                                Ontum Education
+                            </p>
+
+                            <p class="experience-date">
+                                February 2026 – May 2026 · 3 months
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="experience-content">
+
+                        <h4>Project</h4>
+
+                        <p>
+                            Data Analytics and Marketing Attribution Portfolio Project
+                        </p>
+
+                        <h4>Key Responsibilities</h4>
+
+                        <ul class="experience-list">
+                            <li>
+                                Performed data cleaning, preprocessing and exploratory data analysis using Python.
+                            </li>
+
+                            <li>
+                                Analyzed customer activation, retention, conversion funnels and revenue using SQL.
+                            </li>
+
+                            <li>
+                                Developed data transformation pipelines using dbt.
+                            </li>
+
+                            <li>
+                                Analyzed marketing metrics including CAC, ROAS and LTV.
+                            </li>
+
+                            <li>
+                                Developed interactive business intelligence dashboards using Looker Studio.
+                            </li>
+                        </ul>
+
+                        <h4>Technologies Used</h4>
+
+                        <ul class="stack-tags">
+                            <li>Python</li>
+                            <li>SQL</li>
+                            <li>Pandas</li>
+                            <li>NumPy</li>
+                            <li>PostgreSQL</li>
+                            <li>DuckDB</li>
+                            <li>dbt</li>
+                            <li>Looker Studio</li>
+                        </ul>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+        <!-- 4. About Section -->
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container about-layout reveal">
+
+                <header class="section-header">
+                    <p class="section-label">03 / About</p>
+                    <h2 class="section-title" id="about-title">
+                        About Me
+                    </h2>
+
+                    <p class="about-tagline">
+                        Developer · Learner · Problem Solver
+                    </p>
+                </header>
+
+                <div class="about-copy">
+                    <p>
+                        <strong>Hello, I'm Jayasimha Rao M.</strong>
+                    </p>
+
+                    <p>
+                        I'm an MCA student with a strong interest in cloud computing, backend development and artificial intelligence.
+                    </p>
+
+                    <p>
+                        I enjoy building practical applications that solve real-world problems. My project, AyushLink AI, focuses on simplifying clinic appointments and live queue management.
+                    </p>
+
+                    <p>
+                        I'm continuously expanding my technical knowledge and looking for opportunities to contribute to innovative software solutions.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 5. Education Section (Renamed from Timeline until internships/certifications are provided) -->
+        <section class="section section-border" id="education" aria-labelledby="education-title">
+
+            <div class="container">
+
+                <header class="section-header">
+                    <p class="section-label">04 / Education</p>
+                    <h2 class="section-title" id="education-title">
+                        Academic Background
+                    </h2>
+                </header>
+
+                <div class="education-grid">
+
+                    <article class="education-card">
+                        <span class="education-status">Pursuing</span>
+
+                        <h3>Master of Computer Applications (MCA)</h3>
+
+                        <p class="education-university">
+                            Chanakya University, Bengaluru
+                        </p>
+
+                        <p class="education-label">Relevant Coursework</p>
+
+                        <ul class="education-tags">
+                            <li>DBMS</li>
+                            <li>Operating Systems</li>
+                            <li>Computer Networks</li>
+                            <li>Cloud Computing</li>
+                            <li>Data Structures</li>
+                        </ul>
+                    </article>
+
+                    <article class="education-card">
+                        <span class="education-status completed">
+                            Completed
+                        </span>
+
+                        <h3>Bachelor of Computer Applications (BCA)</h3>
+
+                        <p class="education-university">
+                            Seshadripuram College, Tumakuru
+                        </p>
+
+                        <p class="education-affiliation">
+                            Affiliated to Tumkur University
+                        </p>
+
+                        <p class="education-label">Relevant Coursework</p>
+
+                        <ul class="education-tags">
+                            <li>Python</li>
+                            <li>SQL</li>
+                            <li>Data Structures</li>
+                            <li>Database Management</li>
+                            <li>Web Development</li>
+                        </ul>
+
+                        <p class="education-project">
+                            <strong>Academic Project:</strong> AyushLink AI
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section class="section" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
+                <div class="contact-intro reveal">
+
+                    <p class="section-label">06 / Contact</p>
+
+                    <h2 class="section-title" id="contact-title">
+                        Let's Connect
+                    </h2>
+
+                    <p class="contact-lead">
+                        I'm open to internships, entry-level opportunities and professional collaborations.
+                    </p>
+
+                    <dl class="contact-meta">
+
+                        <div class="contact-meta-row">
+                            <dt>Email</dt>
+                            <dd>
+                                <a href="mailto:jayasimham.mca26@chankayauniversity.edu.in">
+                                    jayasimham.mca26@chankayauniversity.edu.in
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="contact-meta-row">
+                            <dt>LinkedIn</dt>
+                            <dd>
+                                <a href="https://www.linkedin.com/in/jayasimha07" target="_blank" rel="noopener noreferrer">
+                                    linkedin.com/in/jayasimha07
+                                </a>
+                            </dd>
+                        </div>
+
+                        <div class="contact-meta-row">
+                            <dt>GitHub</dt>
+                            <dd>
+                                <a href="https://github.com/JAYASIMHA05" target="_blank" rel="noopener noreferrer">
+                                    github.com/JAYASIMHA05
+                                </a>
+                            </dd>
+                        </div>
+
+                    </dl>
+
+                </div>
+
+                <!-- TODO: Set data-endpoint to your Formspree URL (e.g. https://formspree.io/f/xxxxxxx) or serverless endpoint -->
+                <form class="contact-form reveal" id="contact-form" method="POST" data-endpoint="https://script.google.com/macros/s/AKfycbxxE0NmmeWTFpSFk85c4_8lRGEZgl95C0uOyEOFSX_dWXKL7vkr-D5Il5bMlw2OdTs98A/exec" novalidate aria-labelledby="contact-form-heading">
+                    <h3 class="form-title" id="contact-form-heading">Direct message</h3>
+
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" autocomplete="name" required aria-describedby="name-error" placeholder="Your name" />
+                        <p class="field-error" id="name-error" role="alert"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" placeholder="you@company.com" />
+                        <p class="field-error" id="email-error" role="alert"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required aria-describedby="message-error" placeholder="Role, team, or problem context..."></textarea>
+                        <p class="field-error" id="message-error" role="alert"></p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">Send Message</button>
+                    <p class="status-msg" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year">2026</span> Jayasimha Rao M</p>
+            <div class="footer-actions">
+                <!-- TODO: Add real email and remove hidden on the Email item -->
+                <ul class="footer-links" aria-label="Footer contact links">
+                    <li hidden><a class="meta-link" href="mailto:">Email</a></li>
+                    <li><a class="meta-link" href="https://www.linkedin.com/in/jayasimha07" target="_blank" rel="noopener noreferrer">LinkedIn <span class="sr-only">(opens in a new tab)</span></a></li>
+                    <li><a class="meta-link" href="https://github.com/JAYASIMHA05" target="_blank" rel="noopener noreferrer">GitHub <span class="sr-only">(opens in a new tab)</span></a></li>
+                </ul>
+                <a class="meta-link footer-top-link" href="#top">Back to top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./script.js?v=3"></script>
+</body>
+
+</html>

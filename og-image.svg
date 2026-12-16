@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Jayasimha Rao M — Cloud and AI Systems Engineer">
+  <rect width="1200" height="630" fill="#0b0d10" />
+  <rect x="48" y="48" width="1104" height="534" rx="12" fill="#11141a" stroke="#1f242d" stroke-width="2" />
+  <circle cx="106" cy="120" r="6" fill="#38bdf8" />
+  <text x="128" y="126" fill="#9ca3af" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" letter-spacing="2">
+    PORTFOLIO · CLOUD &amp; AI SYSTEMS
+  </text>
+  <text x="100" y="255" fill="#f3f4f6" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="60" font-weight="700">
+    Jayasimha Rao M
+  </text>
+  <text x="100" y="325" fill="#d1d5db" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="30" font-weight="400">
+    Fault-tolerant cloud backends and AI retrieval pipelines
+  </text>
+  <text x="100" y="368" fill="#d1d5db" font-family="-apple-system, BlinkMacSystemFont, Inter, sans-serif" font-size="30" font-weight="400">
+    that stay predictable under load.
+  </text>
+  <rect x="100" y="455" width="380" height="44" rx="6" fill="#161b23" stroke="#2e3542" />
+  <text x="120" y="483" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">
+    [ADD DOMAIN / REPLACE WITH PNG]
+  </text>
+</svg>
