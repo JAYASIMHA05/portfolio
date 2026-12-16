@@ -110,6 +110,10 @@ textarea {
     display: none !important;
 }
 
+textarea {
+    resize: none;
+}
+
 
 /* Visible Keyboard Focus Styles on All Links, Buttons, and Inputs */
 
